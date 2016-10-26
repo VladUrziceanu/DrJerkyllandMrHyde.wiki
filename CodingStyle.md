@@ -214,3 +214,5 @@ Learn the [SOLID design principles](http://en.wikipedia.org/wiki/SOLID_%28object
 Every file should have Windows-style line endings. You shouldn't get warnings in Visual Studio about line endings.
 
 (We can evaluate this rule on the Mac later on)
+
+Source: https://github.com/Hitcents/unity3d-standards/blob/master/coding.md
