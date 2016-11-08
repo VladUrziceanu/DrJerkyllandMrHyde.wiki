@@ -1,0 +1,6 @@
+## Dr. Jerkyll and Mr. Hyde Game ##
+
+* Jocul incepe dupa ce toti jucatorii s-au conectat. Apoi fiecare jucator isi alege un caracter. 
+* Toti jucatorii iau startul in starea de Dr. Jekyll (incet si inofensiv), cu excepția unuia care se afla in starea de Mr. Hyde (rapid si flamand), care timp de 20 de secunde trebuie sa manance cat mai multi jucatori care se afla in starea de Dr. Jekyll pentru a strange puncte. 
+* Un jucator care a fost mancat va fi din nou activ dupa cele 20 de secunde ale lui Mr. Hyde si va aparea pe harta intr-o locatie aleatoare. In continuare, un alt jucator va prelua rolul de Mr. Hyde.
+* Jocul se termina atunci cand toti jucatorii au fost pe rand Mr. Hyde intr-o ordine aleatoare. Castigatorul este cel care a strans cele mai multe puncte (a mancat numarul cel mai mare de jucatori oponenti).
